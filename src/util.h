@@ -12,10 +12,10 @@
 #define AUTONOMOUS_LIGHTING_INTERVAL_MS 5000                            // 5 second interval for autonomous lighting
 
 // Neopixel                         
-#define NEOPIXEL                    16
+#define NEOPIXEL                    0
 #define NEOPIXEL_PIO                pio0
 #define NEOPIXEL_BITRATE            800000
-#define NEOPIXEL_COUNT              2
+#define NEOPIXEL_COUNT              15
 
 // LampArray Attributes
 #define LAMPARRAY_LAMP_COUNT        NEOPIXEL_COUNT
@@ -26,11 +26,25 @@
 
 // Lamp Attributes
 static Position LampPositions[NEOPIXEL_COUNT] = {
-    {0, 0, 0}, {800000, 300000, 0}
+    {0, 60, 0},
+    {0, 45, 0},
+    {0, 30, 0},
+    {0, 15, 0},
+    {0, 0, 0},
+    {27, 0, 0},
+    {27, 15, 0},
+    {27, 30, 0},
+    {27, 45, 0},
+    {27, 60, 0},
+    {54, 60, 0},
+    {54, 45, 0},
+    {54, 30, 0},
+    {54, 15, 0},
+    {54, 0, 0},
 };
 
 // Misc.
-#define AUTONOMOUS_LIGHTING_COLOR   (LampColor){255, 0, 0}
+#define AUTONOMOUS_LIGHTING_COLOR   (LampColor){125, 125, 255}
 #define AUTONOMOUS_LIGHTING_EFFECT  BLINK
 
 #endif

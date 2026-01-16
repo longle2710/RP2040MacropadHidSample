@@ -170,9 +170,9 @@ uint8_t const * tud_descriptor_configuration_cb(uint8_t index) {
 char const* string_desc_arr [] = {
     (const char[]) { 0x09, 0x04 }, // 0: is supported language is English (0x0409)
     "Adafruit",                    // 1: Manufacturer
-    "Macropad",                    // 2: Product
+    "Gundam Stand RGB",                    // 2: Product
     "RP2040 Pico",                 // 3: Serials, Should use chip ID
-    "Macropad Serial",             // 4: CDC Interface
+    "LED Controller Serial",             // 4: CDC Interface
 };
 
 static uint16_t _desc_str[32];
